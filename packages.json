@@ -20,6 +20,13 @@
       "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.FamBox-v1.1.0/Parshenkov.FamBox_Setup_1.1.0.0.exe",
       "id": "Parshenkov.FamBox",
       "description": "Инструменты для работы с семействами Revit"
+    },
+    {
+      "description": "Универсальный AI-ассистент для Windows и Revit",
+      "latestVersion": "1.0.2",
+      "id": "Parshenkov.Agent",
+      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.Agent-v1.0.2/Parshenkov.Agent_Setup_1.0.2.exe",
+      "name": "Parshenkov Agent"
     }
   ]
 }
