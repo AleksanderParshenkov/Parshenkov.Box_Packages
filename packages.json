@@ -23,9 +23,9 @@
     },
     {
       "description": "Универсальный AI-ассистент для Windows и Revit",
-      "latestVersion": "1.0.4",
+      "latestVersion": "1.0.5",
       "id": "Parshenkov.Agent",
-      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.Agent-v1.0.4/Parshenkov.Agent_Setup_1.0.4.exe",
+      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.Agent-v1.0.5/Parshenkov.Agent_Setup_1.0.5.exe",
       "name": "Parshenkov Agent"
     }
   ]
