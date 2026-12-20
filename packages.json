@@ -9,9 +9,9 @@
     },
     {
       "description": "Различные инструменты для Revit",
-      "latestVersion": "1.1.1",
+      "latestVersion": "1.2.0",
       "name": "Parshenkov Revit Tools",
-      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.RevTools-v1.1.1/Parshenkov.RevTools_Setup_1.1.1.0.exe",
+      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.RevTools-v1.2.0/Parshenkov.RevTools_Setup_1.2.0.0.exe",
       "id": "Parshenkov.RevTools"
     },
     {
