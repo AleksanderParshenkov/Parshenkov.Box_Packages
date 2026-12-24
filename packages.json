@@ -27,6 +27,13 @@
       "id": "Parshenkov.Agent",
       "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.Agent-v1.0.5/Parshenkov.Agent_Setup_1.0.5.exe",
       "name": "Parshenkov Agent"
+    },
+    {
+      "id": "Parshenkov.Health",
+      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.Health-v1.0.2/Parshenkov.Health_Setup_1.0.2.exe",
+      "name": "Parshenkov Health",
+      "description": "Трекер здоровья, разминок за компьютером и личных замеров",
+      "latestVersion": "1.0.2"
     }
   ]
 }
