@@ -30,10 +30,10 @@
     },
     {
       "id": "Parshenkov.Health",
-      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.Health-v1.0.4/Parshenkov.Health_Setup_1.0.4.exe",
+      "downloadUrl": "https://github.com/AleksanderParshenkov/Parshenkov.Box_Packages/releases/download/Parshenkov.Health-v1.0.5/Parshenkov.Health_Setup_1.0.5.exe",
       "name": "Parshenkov Health",
       "description": "Трекер здоровья, разминок за компьютером и личных замеров",
-      "latestVersion": "1.0.4"
+      "latestVersion": "1.0.5"
     }
   ]
 }
